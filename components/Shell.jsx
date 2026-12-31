@@ -61,7 +61,7 @@ function Footer({ active }) {
 }
 
 /* Everything around a page. path: its address; active: the menu entry to mark; effects: a page's own set of scripts */
-export default function Shell({ path, active = path, trade, after, effects = <SiteEffects />, children }) {
+export default function Shell({ path, active = path, trade, effects = <SiteEffects />, children }) {
   return <>
     <Veil path={path} trade={trade} />
     <a className="skip" href="#main">Skip to content</a>
@@ -69,7 +69,6 @@ export default function Shell({ path, active = path, trade, after, effects = <Si
     <Menu active={active} />
     <main id="main">{children}</main>
     <Footer active={active} />
-    {after}
     <button className="to-top" type="button" data-top="" aria-label="Back to top"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" /><circle className="done" cx="28" cy="28" r="26" pathLength="1" /><path d="M28 37V19M20 27l8-8 8 8" /></svg></button>
     {effects}
   </>;

@@ -120,7 +120,7 @@ export default function molecules() {
   /* ---------- hero: three shapes over two extra screens of scrolling ---------- */
   function hero() {
     const el = document.querySelector('.hero'); if (!el) return; const says = [...el.querySelectorAll('.say')], bar = el.querySelector('.hero-bar i');
-    let q = 0, turn = 0, was = 0, open = 0; const f = new Field(el.querySelector('canvas'), ['tangle', 'flow', 'screen', 'look', 'mail'], { n: small ? 7000 : 17000, zone: el, steer: true, layout: ({ w, h, p }) => w > 900 ? { x: w * .73, y: h * .54, s: Math.min(h * .4, w * .22) * (1 - .2 * Math.max(0, 1 - Math.abs(p - 1))) } : { x: w / 2, y: h * .33, s: Math.min(w * .39, h * .23) },
+    let q = 0, turn = 0, was = 0, open = 0; const f = new Field(el.querySelector('canvas'), ['tangle', 'flow', 'screen', 'look', 'mail'], { n: small ? 7000 : 17000, zone: el, steer: true, layout: ({ w, h, p }) => w > 900 || w > h * 1.3 ? { x: w * .73, y: h * .54, s: Math.min(h * .4, w * .22) * (1 - .2 * Math.max(0, 1 - Math.abs(p - 1))) } : { x: w / 2, y: h * .33, s: Math.min(w * .39, h * .23) * (1 - .2 * Math.max(0, 1 - Math.abs(p - 1))) },
       tick: (f, ms) => { const to = calm ? 0 : clamp((q - .06) / .36) + clamp((q - .54) / .34); const d = Math.min(50, ms - (was || ms)) / 1000, base = Math.round(f.p); was = ms;
         // a hovered button borrows the molecules: they settle, take its shape, and go back when it is left
         if (f.m === undefined) { if (turn && Math.abs(f.p - base) < .012) { f.p = base; f.from = base; f.to = turn; f.m = 0; } else f.p += ((turn ? base : to) - f.p) * .14; }

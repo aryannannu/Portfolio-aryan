@@ -77,32 +77,12 @@ export default function site() {
   menu.addEventListener('cancel', e => { e.preventDefault(); leave(); });
   menu.addEventListener('click', e => { if (e.target.closest('[data-close]')) leave(); else if (e.target.closest('a')) shut(); });
   menu.addEventListener('close', () => { menu.classList.remove('in', 'bye'); menu.style.background = ''; clearInterval(turn); });
-  const up = $('[data-top]'), rise = () => { const max = root.scrollHeight - innerHeight; up.classList.toggle('on', scrollY > innerHeight * .8); up.style.setProperty('--read', max > 0 ? Math.min(1, scrollY / max) : 0); };
+  const up = $('[data-top]'), hero = $('.hero'); let lastY = 0; const rise = () => { const max = root.scrollHeight - innerHeight, by = scrollY - lastY;
+    /* on small screens the button waits until the reader turns back, or reaches the end */
+    if (Math.abs(by) > 4 || scrollY >= max - 60) { up.classList.toggle('back-up', (by < 0 && scrollY > (hero ? hero.offsetHeight : 0)) || scrollY >= max - 60); lastY = scrollY; } up.classList.toggle('on', scrollY > innerHeight * .8); up.style.setProperty('--read', max > 0 ? Math.min(1, scrollY / max) : 0); };
   addEventListener('scroll', rise, { passive: true }); addEventListener('resize', rise); rise();
   $$('.photo').forEach(p => ['pointerenter', 'pointerleave'].forEach(n => p.addEventListener(n, e => { const r = p.getBoundingClientRect(); p.style.setProperty('--x', e.clientX - r.left + 'px'); p.style.setProperty('--y', e.clientY - r.top + 'px'); })));
   up.addEventListener('click', () => { scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); $('.mark').focus({ preventScroll: true }); });
-
-  /* home: the rail on the right shows the current section and jumps to any other */
-  const rail = $('.rail');
-  if (rail) {
-    const go = $$('a', rail), spots = go.map(a => $(a.hash)), btn = $('.rail-btn', rail), tip = $('.rail-tip', rail); let cur = 0, goal = -1, rest = 0, hide = 0;
-    const end = () => root.scrollHeight - innerHeight, topOf = i => Math.min(end(), Math.max(0, Math.round(scrollY + spots[i].getBoundingClientRect().top - lift(spots[i]))));
-    /* on small screens a heading can sit close to the top of its section: leave room for the header */
-    const lift = s => { const h = $('.sec-head', s); return h ? Math.max(0, 124 - (h.getBoundingClientRect().top - s.getBoundingClientRect().top)) : 0; };
-    const open = on => { rail.classList.toggle('open', on); btn.setAttribute('aria-expanded', String(on)); };
-    const set = i => { if (i === cur) return; cur = i; go.forEach((a, k) => { a.classList.toggle('past', k < i); k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
-      const name = tip.textContent = $('.rail-now', rail).textContent = go[i].textContent; if (!name) return; tip.style.top = go[i].offsetTop + go[i].offsetHeight / 2 + 'px'; tip.classList.add('on'); clearTimeout(hide); hide = setTimeout(() => tip.classList.remove('on'), 1600); };
-    const spy = () => { rail.classList.toggle('on', scrollY > innerHeight * .8); if (goal >= 0) return set(goal); if (scrollY >= end() - 2) return set(go.length - 1); let i = 0; spots.forEach((s, k) => { if (s.getBoundingClientRect().top <= innerHeight * .4) i = k; }); set(i); };
-    /* pictures that load on the way can move the page, so the landing is checked once it is still */
-    const settle = () => { clearTimeout(rest); rest = setTimeout(() => { if (goal >= 0 && Math.abs(scrollY - topOf(goal)) > 3) scrollTo({ top: topOf(goal), behavior: 'instant' }); goal = -1; spy(); }, 220); };
-    /* far away: cut to just before the section, then glide in, so the journey and the lift do not play on the way */
-    const jump = i => { goal = i; const to = topOf(i), far = to - scrollY, near = innerHeight * .35; open(false); if (calm) scrollTo({ top: to, behavior: 'instant' }); else { if (Math.abs(far) > innerHeight * 1.2) scrollTo({ top: to - Math.sign(far) * near, behavior: 'instant' }); scrollTo({ top: topOf(i), behavior: 'smooth' }); } spy(); settle(); };
-    go.forEach((a, i) => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); jump(i); spots[i].tabIndex = -1; spots[i].focus({ preventScroll: true }); }));
-    btn.addEventListener('click', () => open(!rail.classList.contains('open')));
-    addEventListener('pointerdown', e => { if (!rail.contains(e.target)) open(false); }); rail.addEventListener('keydown', e => { if (e.key === 'Escape' && rail.classList.contains('open')) { open(false); btn.focus(); } });
-    for (const k of ['wheel', 'touchmove']) addEventListener(k, () => { goal = -1; }, { passive: true });
-    addEventListener('scroll', () => { spy(); if (goal >= 0) settle(); }, { passive: true }); addEventListener('resize', spy); spy();
-  }
 
   /* entrances: hidden only once this script is running and only below the fold */
   if (!calm && 'IntersectionObserver' in window) {

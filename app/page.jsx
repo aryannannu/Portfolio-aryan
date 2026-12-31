@@ -1,7 +1,6 @@
 import HomeEffects from '@/components/effects/HomeEffects';
 import Craft from '@/components/home/Craft';
 import Lift from '@/components/home/Lift';
-import Rail from '@/components/home/Rail';
 import { ContactCta, DesignProcess, Education, Experience, Head, Photo, Places } from '@/components/shared';
 import Shell from '@/components/Shell';
 import { facts, skills, teamSteps, toolTokens } from '@/content/home';
@@ -16,7 +15,7 @@ const splash = `(function(){try{if(!sessionStorage.getItem('seen')&&!matchMedia(
 export default function Home() {
   return <>
     <script dangerouslySetInnerHTML={{ __html: splash }} />
-    <Shell path="/" after={<Rail />} effects={<HomeEffects />}>
+    <Shell path="/" effects={<HomeEffects />}>
       <div id="splash"><canvas aria-hidden="true" /><progress className="vh" max="100" value="0" aria-label="Loading" /><output aria-hidden="true">0</output><button type="button">Skip</button></div>
 
       <section id="s-start" className="hero"><div className="hero-pin">
@@ -35,7 +34,7 @@ export default function Home() {
       <Lift id="s-work" projects={psquare} />
       <section className="wrap"><p className="after"><a className="btn" href="/work">{`See all ${projects.length} projects`}</a></p></section>
 
-      <section id="s-skills" className="sec tone"><div className="wrap"><Head title="Play with my skills">Hover to read one. Pick it up and throw it around. Nothing here can break.</Head>
+      <section id="s-skills" className="sec tone"><div className="wrap"><Head title="Play with my skills">Pick one to read about it, or throw it around. Nothing here can break.</Head>
         <div className="play-wrap"><div className="play-side"><p id="play-say" aria-live="polite"><b>{skills[0][0]}</b><span>{skills[0][2]}</span></p><button type="button" className="btn small" id="shake">Shake the box</button></div>
           <div id="play">{skills.map(([name, colour, say]) => <button key={name} type="button" className={`f-${colour}`} data-say={say}>{name}</button>)}{toolTokens.map(name => <button key={name} type="button" className="tool">{name}</button>)}</div></div>
       </div></section>
