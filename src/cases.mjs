@@ -1,0 +1,82 @@
+// The five Psquare projects. Facts come from "Psquare Projects.md"; nothing is added to them.
+// role: fill in your own part in a project and it appears on the card and page as "My part".
+export default [
+{
+  slug: 'sline-sales', dir: 'sline-sales', field: 'blue', title: 'Sline Sales', role: '',
+  promise: 'Elevator sales and delivery, from the first phone call to a lift running in the building.',
+  line: 'Leads, quotes, payment milestones, shipments and the team doing the work, held in one place.',
+  tags: ['Sales', 'Logistics', 'Design system'], cover: ['web-01-dashboard', 'mobile-01-sales-home'],
+  stops: ['Dashboard', 'Leads pipeline', 'Team member', 'Shipments'],
+  facts: [['Platform', 'Web and mobile'], ['Year', '2026'], ['Status', 'In use at Sline Elevator']],
+  summary: [['Problem', 'One sale is really a lead, a quote, a contract, a payment plan, a shipment and an installation, each with a different owner.'], ['What was built', 'A six-stage pipeline, three dashboards, and shipments and payments that sit next to the work they affect.'], ['Where it stands', 'Sline Elevator\'s team uses it in their own work.']],
+  hero: ['web-01-dashboard', 'Main dashboard: revenue, task allocation, team and shipments in one view'],
+  sections: [
+    { id: 'problem', nav: 'Problem', title: 'Selling an elevator is not one sale', text: 'It stretches over months, with different people owning each step.', list: [['The deal lived in people\'s heads', 'Where a lead stood, who spoke to them last and what was promised sat in calls and chats.'], ['Money and logistics ran apart', 'Nobody could see if a delay on one side would hit the other.'], ['Leadership had no single view', 'The CEO could not see sales and the team\'s workload together.']] },
+    { id: 'pipeline', nav: 'Pipeline', title: 'Six stages, read the same way by everyone', text: 'Every lead moves through the same stages, from new lead to job won. A member\'s profile then shows their tasks and their sales together, because that is the question a CEO actually asks.', shots: [['web-02-leads-pipeline', 'The six-stage leads pipeline'], ['web-03-team-member', 'A team member: tasks and sales performance on one screen']] },
+    { id: 'delivery', nav: 'Delivery and money', title: 'Shipments as a timeline, payments as milestones', text: 'Each order shows where it is between factory, port, customs and site. Each project carries its payment plan, so a stalled payment is visible next to the work it holds up.', shots: [['web-04-shipments', 'Shipments: status, value and history'], ['web-07-payment-milestones', 'Payment milestones for one project']] },
+    { id: 'decisions', nav: 'Decisions', title: 'The calls that shaped it', list: [['No page scroll on dashboards', 'Cards scroll inside themselves, so a leader can scan everything without losing their place.'], ['People and performance on one screen', 'Tasks and sales are read together, not in two reports.'], ['Projects, then departments, then tasks', 'Work is structured the way the company is.']], shots: [['web-06-project-overview', 'Project overview after the sale'], ['web-05-elevator-catalogue', 'Elevator catalogue']] },
+    { id: 'mobile', nav: 'On mobile', title: 'The field side, sized for a phone', text: 'Sales, team view, shipments, payments and the elevator catalogue.', phones: [['mobile-01-sales-home', 'Sales home'], ['mobile-02-team', 'Team view'], ['mobile-03-project-workload', 'Project workload'], ['mobile-04-payment-milestones', 'Payment milestones'], ['mobile-05-shipment-tracking', 'Shipment tracking'], ['mobile-06-elevator-catalogue', 'Elevator catalogue'], ['mobile-07-timeline', 'Project timeline']] },
+    { id: 'now', nav: 'Where it stands', title: 'Where it stands', text: 'Sline Sales was built for one company, around how it sells. The company has shown Sline at industry exhibitions and summits, including in Chicago and China, and the response was good.' },
+  ],
+},
+{
+  slug: 'sline-services', dir: 'sline-services', field: 'green', title: 'Sline Services', role: '',
+  promise: 'When a lift stops, the client, the technician and the office see the same thing.',
+  line: 'A client app, a technician app and a live operations dashboard for one elevator service company.',
+  tags: ['Service design', 'Field work', 'Live operations'], cover: ['web-01-dashboard', 'client-01-home'],
+  stops: ['Dashboard', 'Live tracking', 'Operations', 'Parts bag'],
+  facts: [['Platform', 'Android, iOS and web'], ['Industry', 'Elevators'], ['Status', 'Live']], link: ['slinetech.com', 'https://slinetech.com'],
+  summary: [['Problem', 'After-sales service ran on phone calls, manual requests and paper trails.'], ['What was built', 'One product for three very different people: the client, the technician and the admin.'], ['Where it stands', 'Used inside Sline for its own service work.']],
+  hero: ['web-01-dashboard', 'Dashboard: the emergency, the map and each technician\'s day'],
+  sections: [
+    { id: 'problem', nav: 'Problem', title: 'Service ran on phone calls', text: 'The company designs, installs and maintains lifts and escalators. What happened after the sale was hard to see for everyone.', list: [['Delayed communication', 'Breakdowns were reported by call, which slowed the response.'], ['Missed maintenance', 'Clients did not know when the next service was due.'], ['Poor tracking', 'No record of where technicians were or what had been done.'], ['Scattered records', 'Requests, callbacks, contracts and asset history were tracked separately.']] },
+    { id: 'decision', nav: 'The decision', title: 'Where should dispatch live?', text: 'It is the moment the whole product exists for, so its place shaped everything around it.', options: [{ name: 'A dedicated dispatch page', wire: ['Dispatch', 'Leave the map', 'Assign, then come back'], text: 'Calm and focused, but the operator leaves the map and the queue to assign a job.' }, { name: 'Assign inside the dashboard', wire: ['The emergency', 'The map', 'Each technician\'s day'], text: 'Denser, but the request, the map and the technicians stay in one view. Sending someone shows what it moves.', chosen: true }], shots: [['web-04-live-tracking', 'Live tracking'], ['web-02-operations', 'Operations']] },
+    { id: 'client', nav: 'Client app', title: 'Every screen answers a question they used to phone about', list: [['Stuck in a lift', 'An SOS button connects straight to emergency support.'], ['Who is coming, and when', 'Live location, technician details and arrival time.'], ['What am I covered for', 'Plan, validity and covered spare parts.'], ['What was done last time', 'Issues found, work completed and parts replaced, per lift.']], phones: [['client-01-home', 'Home'], ['client-02-sos', 'SOS'], ['client-03-technician-on-the-way', 'Technician on the way'], ['client-04-callback', 'Callback'], ['client-05-membership', 'Membership'], ['client-06-rate-the-visit', 'Rating the visit']] },
+    { id: 'technician', nav: 'Technician app', title: 'No more guessing what to carry', text: 'The app replaces the notebook, the group chat and the guesswork. The spare parts each service needs are listed, so the technician arrives prepared.', phones: [['technician-01-today', 'Today\'s jobs'], ['technician-02-parts-bag', 'The parts bag'], ['technician-03-checklist', 'Service checklist']], shots: [['web-03-technician-bag', 'The same bag, seen from the office']] },
+    { id: 'change', nav: 'What to change', title: 'What should be different next time', list: [['Agree on the numbers first', 'Pick two measures before design starts, such as time to assign and first-visit fix rate.'], ['Test in the field sooner', 'The technician app is used one-handed and in a hurry.'], ['Design the bad-signal states early', 'Offline and empty states deserve the same care as the happy path.']] },
+  ],
+},
+{
+  slug: 'arcgrow', dir: 'arcgrow', field: 'yellow', title: 'ArcGrow', role: '',
+  promise: 'One place for everything an architecture project leaves in the gaps.',
+  line: 'Projects, drawings, teams, consultants and approvals for architecture and design firms, in one system.',
+  tags: ['Architecture', 'Project operations', 'Documents'], cover: ['web-03-arc-board', 'mobile-02-board'],
+  facts: [['Platform', 'Web and mobile'], ['Year', '2026'], ['Status', 'Now being marketed']],
+  summary: [['Problem', 'Architects, clients, consultants, vendors and site teams each work in their own channel.'], ['What was built', 'Nine named modules, each owning one part of the work.'], ['Where it stands', 'Built and now being marketed. It is too early for results.']],
+  hero: ['web-01-project-overview', 'Project overview'],
+  sections: [
+    { id: 'problem', nav: 'Problem', title: 'The project lives in the gaps', text: 'ArcGrow starts from the places where execution breaks down.', list: [['Fragmented communication', 'Scattered WhatsApp groups, emails and disconnected discussions.'], ['Drawing revision confusion', 'Multiple versions across teams cause delays and errors on site.'], ['Limited visibility', 'Management struggles to see progress, workload and milestones.'], ['Unstructured execution', 'Manual follow-ups reduce accountability.']] },
+    { id: 'approach', nav: 'Approach', title: 'In the order a project moves', text: 'Planning, coordination, documentation, approvals, execution, delivery. Office teams and site teams use it differently, so desktop and mobile are given different jobs.', shots: [['web-02-task-details', 'Task details'], ['web-03-arc-board', 'Arc Board: tasks, priorities and workload']] },
+    { id: 'modules', nav: 'Modules', title: 'A name for every kind of work', text: 'A firm can always tell where a task, a drawing or a conversation belongs.', list: [['Arc Docs', 'Revisions, drawing repositories and approvals.'], ['Arc Chats', 'Project conversations between every stakeholder.'], ['Arc Calendar', 'Client meetings, site visits, deadlines and reviews.'], ['Arc Portfolio', 'Completed projects turned into client-ready showcases.']], shots: [['web-04-arc-docs', 'Arc Docs'], ['web-05-arc-chats', 'Arc Chats'], ['web-06-arc-calendar', 'Arc Calendar'], ['web-07-arc-portfolio', 'Arc Portfolio'], ['web-08-arc-notes', 'Arc Notes']] },
+    { id: 'mobile', nav: 'On mobile', title: 'For the people on site', phones: [['mobile-01-sign-in', 'Sign in'], ['mobile-02-board', 'Board'], ['mobile-03-task-and-subtasks', 'Task and subtasks'], ['mobile-04-calendar', 'Calendar'], ['mobile-05-documents', 'Documents'], ['mobile-06-chats', 'Chats'], ['mobile-07-team', 'Team'], ['mobile-08-notes', 'Notes']] },
+  ],
+},
+{
+  slug: 'psquare-website', dir: 'psquare-website', field: 'blue', title: 'Psquare Company website', role: '',
+  promise: 'Say what the studio does in one line, then let the work prove it.',
+  line: 'A studio site rebuilt from scratch: structure, two themes, motion films and the build.',
+  tags: ['Website', 'Two themes', 'Motion'], cover: ['web-01-home-dark'],
+  stops: ['Home page', 'Version one,  hero', 'Version one,  work', 'Selected work'],
+  facts: [['Tools', 'Figma and Claude Code'], ['Time', 'About 1.5 months'], ['Status', 'Launching soon']], link: ['Preview the site', 'https://psquareweb.vercel.app/'],
+  summary: [['Problem', 'The old site was a dark template with no hierarchy and almost nothing about what Psquare builds.'], ['What was built', 'A site that leads with real products, in two fully designed themes.'], ['Where it stands', 'Built, and going live soon. There are no traffic numbers to share yet.']],
+  hero: ['web-01-home-dark', 'Home page, dark theme'],
+  sections: [
+    { id: 'first', nav: 'The first version', title: 'The first version was set aside', text: 'It worked, and it told the story in long scroll chapters. To a first-time visitor it read like every other company site: slow to get to the point. So it was rebuilt.', list: [['Kept', 'The headline, the purple and the product videos.'], ['Cut', 'The long narrative chapters and most of the copy.'], ['Changed', 'Work moved up to carry the message, and the site got a second theme.']], shots: [['web-09-version-one-home', 'Version one, set aside: the home page'], ['web-10-version-one-story', 'Version one, set aside: story chapters']] },
+    { id: 'work', nav: 'Lead with the work', title: 'One line, then real screens', text: 'Each product gets its own scene with the actual interface, and a case page that follows it into the place it is used.', shots: [['web-03-selected-work', 'Selected work, one product per scene'], ['web-04-case-page', 'Sline Sales case page'], ['web-07-studio-wall', 'The studio wall: product films playing on devices']] },
+    { id: 'themes', nav: 'Two themes', title: 'Two themes, designed twice', text: 'Light was not inverted from dark. Gradients, surfaces, buttons and contrast were tuned for each, so neither feels like the fallback.', shots: [['web-02-home-light', 'Home page, light theme'], ['web-05-capabilities-dark', 'Capabilities, dark'], ['web-06-capabilities-light', 'Capabilities, light'], ['web-08-footer', 'The closing call to action and footer']] },
+  ],
+},
+{
+  slug: 'sline-tech', dir: 'sline-tech-website', field: 'green', title: 'Sline Tech website', role: '',
+  promise: 'A platform with many moving parts, explained without a feature dump.',
+  line: 'The website for the company behind the Sline aftersales platform.',
+  tags: ['Website', 'Product story'], cover: ['web-01-home'],
+  stops: ['Home page', 'Problems', 'What Sline is'],
+  facts: [['Client', 'Sline Technologies'], ['Year', '2026'], ['Status', 'Live']], link: ['slinetech.com', 'https://slinetech.com'],
+  summary: [['Brief', 'Say what the platform is in one line, then earn the demo request.'], ['What was built', 'A site that opens with the problems buyers already know.'], ['Where it stands', 'Live, with the platform story, modules, industries, an FAQ and a demo request.']],
+  hero: ['web-01-home', 'Home page'],
+  sections: [
+    { id: 'problems', nav: 'Problems first', title: 'Problems first, features second', text: 'Each problem sits next to the real product screen that fixes it, shown on a device in a dark, quiet set.', list: [['Missed maintenance', 'Schedules tracked by hand slip, and breakdowns follow.'], ['Delayed response', 'Without structured dispatch the right technician arrives late.'], ['Poor coordination', 'Requests, callbacks and contracts live in different channels.'], ['Fragmented history', 'Equipment data, service records and warranties are scattered.']], shots: [['web-02-problems', 'Problems, each paired with the screen that fixes it'], ['web-03-what-sline-is', 'What Sline is, in two sentences']] },
+  ],
+}];
+

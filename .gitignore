@@ -1,0 +1,9 @@
+# built by: npm run build
+site/
+node_modules/
+
+# old drafts and local settings, kept on this computer only
+src/archive/
+.claude/
+.env*
+*.log
