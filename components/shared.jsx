@@ -29,7 +29,7 @@ export function Photo({ eager }) {
 
 /* the design process: a double diamond made of molecules (effects/process.js) */
 export const DesignProcess = ({ id, aiHref }) => <section id={id} className="sec tone"><div className="wrap">
-  <Head title="How I design">Open up, narrow down, then do it once more. Move across the shape, or pick a step.</Head>
+  <Head title="How I design">Open up, narrow down, then do it once more. Pick a step to see what I do there.</Head>
   <div className="proc"><div className="proc-map"><canvas aria-hidden="true" /><span style={{ left: '40%' }}>One clear problem</span><span style={{ left: '80%' }}>One clear answer</span></div>
     <div className="proc-tabs" role="group" aria-label="Steps of my design process">{phases.map(([name, ...say], i) => <button key={name} type="button" aria-pressed={i === 0} data-say={JSON.stringify(say)}>{name}</button>)}</div>
     <div className="proc-say" aria-live="polite"><p className="proc-q" data-k="">{phases[0][1]}</p><div><h3>What I do</h3><p data-k="">{phases[0][2]}</p></div><div><h3>What comes out</h3><p data-k="">{phases[0][3]}</p></div></div></div>

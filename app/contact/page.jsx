@@ -8,7 +8,7 @@ export const metadata = meta('/contact', 'Contact Aryan Choudhary', 'Get in touc
 /* checked and sent by effects/site.js */
 export default function Contact() {
   return <Shell path="/contact">
-    <section className="wrap contact"><div><h1>Tell me what is tangled.</h1><p className="lead">A role, a project or a half-formed idea are all fine. A few honest sentences are enough to start.</p><dl className="reach"><div><dt>Write to me</dt><dd><a className="bigmail" href={mail}>{cfg.email}</a></dd></div><div><dt>Call me</dt><dd><a className="bigmail" href={tel}>{cfg.phone}</a></dd></div></dl></div>
+    <section className="wrap contact"><div><h1>Tell me what is tangled.</h1><p className="lead">A role, a project, a half-formed idea: all are welcome. A few honest sentences are enough to start.</p><dl className="reach"><div><dt>Write to me</dt><dd><a className="bigmail" href={mail}>{cfg.email}</a></dd></div><div><dt>Call me</dt><dd><a className="bigmail" href={tel}>{cfg.phone}</a></dd></div></dl></div>
       <form className="panel" id="contact" noValidate data-endpoint={cfg.formEndpoint} data-email={cfg.email}>
         <div className="fld"><label htmlFor="n">Your name</label><input id="n" name="name" autoComplete="name" required aria-describedby="n-e" /><p className="err" id="n-e" /></div>
         <div className="fld"><label htmlFor="e">Email</label><input id="e" name="email" type="email" autoComplete="email" required aria-describedby="e-e" /><p className="err" id="e-e" /></div>

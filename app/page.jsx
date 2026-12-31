@@ -34,7 +34,7 @@ export default function Home() {
       <Lift id="s-work" projects={psquare} />
       <section className="wrap"><p className="after"><a className="btn" href="/work">{`See all ${projects.length} projects`}</a></p></section>
 
-      <section id="s-skills" className="sec tone"><div className="wrap"><Head title="Play with my skills">Pick one to read about it, or throw it around. Nothing here can break.</Head>
+      <section id="s-skills" className="sec tone"><div className="wrap"><Head title="Play with my skills">Pick a bubble to read about it, or throw it around. Nothing here can break.</Head>
         <div className="play-wrap"><div className="play-side"><p id="play-say" aria-live="polite"><b>{skills[0][0]}</b><span>{skills[0][2]}</span></p><button type="button" className="btn small" id="shake">Shake the box</button></div>
           <div id="play">{skills.map(([name, colour, say]) => <button key={name} type="button" className={`f-${colour}`} data-say={say}>{name}</button>)}{toolTokens.map(name => <button key={name} type="button" className="tool">{name}</button>)}</div></div>
       </div></section>
@@ -42,7 +42,7 @@ export default function Home() {
       <Craft id="s-craft" />
       <DesignProcess id="s-process" aiHref="/approach" />
 
-      <section id="s-team" className="sec wrap"><Head title="How a team stays aligned">I coordinate 10+ members and guide developers through the same five steps on every feature.</Head>
+      <section id="s-team" className="sec wrap"><Head title="How a team stays aligned">I coordinate 10+ team members and guide developers through the same five steps on every feature.</Head>
         <div className="team" data-mol-zone=""><canvas data-mol={teamSteps.map(s => s[0]).join()} aria-hidden="true" /><ol className="steps">{teamSteps.map(([shape, name, say]) => <li key={shape} data-shape={shape}><h3>{name}</h3><p>{say}</p></li>)}</ol></div>
       </section>
 
