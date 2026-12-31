@@ -1,25 +1,29 @@
 # Aryan Choudhary, portfolio
 
-Personal portfolio of a product designer and UX team lead. Plain HTML, CSS and JavaScript, with no framework and nothing to install.
+Personal portfolio of a product designer and UX team lead. Built with Next.js and React; every page is made ahead of time as static HTML. The molecule, lift and journey animations are hand-written WebGL, Canvas and CSS, with no animation library.
 
 ## Run it
 
-Needs Node.js 20.11 or newer.
+Needs Node.js 20.9 or newer.
 
 ```
-npm start
+npm install
+npm run dev
 ```
 
-This builds the site into `site/` and serves it at http://localhost:4173. To only build it, use `npm run build`.
+Opens on http://localhost:4173. For the real build: `npm run build`, then `npm start`.
 
 ## Where things are
 
-- `build.mjs`: page templates and the build
-- `src/config.mjs`: contact details and form settings
-- `src/cases.mjs`, `src/platforms.mjs`: project content
-- `src/styles.css`, `src/*.js`: styles and interactions
-- `assets/`: images, fonts and the resume
+- `app/`: the pages and `globals.css`
+- `components/`: the header, footer, cards, lift and other parts of a page
+- `content/`: all text and settings. Contact details and the form are in `content/config.js`
+- `effects/`: animations and interactions, started by `components/effects/`
+- `media/`: original pictures. After changing one, run `npm run images`
+- `public/assets/`: what visitors download (made from `media/`), fonts and the resume
+
+`npm run resume` makes the resume PDF again. `npm run screens` draws the illustrative case study screens again. Both need Chrome.
 
 ## Hosting
 
-Any static host works: build command `npm run build`, output folder `site`.
+Vercel builds and publishes every push to `main`.

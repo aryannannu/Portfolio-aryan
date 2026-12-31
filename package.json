@@ -2,5 +2,20 @@
   "name": "aryan-choudhary-portfolio",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node build.mjs", "start": "node build.mjs && node serve.mjs" }
+  "scripts": {
+    "dev": "next dev -p 4173",
+    "build": "next build",
+    "start": "next start -p 4173",
+    "images": "node scripts/images.mjs",
+    "resume": "node scripts/resume-pdf.mjs",
+    "screens": "node scripts/screens/make.mjs && node scripts/images.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
 }

@@ -1,0 +1,519 @@
+{
+ "arcgrow/mobile-01-sign-in": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-02-board": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-03-task-and-subtasks": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-04-calendar": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-05-documents": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-06-chats": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-07-team": [
+  360,
+  646
+ ],
+ "arcgrow/mobile-08-notes": [
+  360,
+  646
+ ],
+ "arcgrow/web-01-project-overview": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-02-task-details": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-03-arc-board": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-04-arc-docs": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-05-arc-chats": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-06-arc-calendar": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-07-arc-portfolio": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "arcgrow/web-08-arc-notes": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "construction/mobile-01-site": [
+  360,
+  702
+ ],
+ "construction/mobile-02-scan": [
+  360,
+  702
+ ],
+ "construction/mobile-03-receive": [
+  360,
+  702
+ ],
+ "construction/web-01-dashboard-m": [
+  480,
+  720
+ ],
+ "construction/web-01-dashboard": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "construction/web-02-materials-m": [
+  480,
+  720
+ ],
+ "construction/web-02-materials": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "construction/web-03-ticket-m": [
+  480,
+  720
+ ],
+ "construction/web-03-ticket": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "enterprise-hr/web-01-dashboard-m": [
+  480,
+  720
+ ],
+ "enterprise-hr/web-01-dashboard": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "enterprise-hr/web-02-directory-m": [
+  480,
+  720
+ ],
+ "enterprise-hr/web-02-directory": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "enterprise-hr/web-03-shifts-m": [
+  480,
+  720
+ ],
+ "enterprise-hr/web-03-shifts": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "enterprise-hr/web-04-payroll-m": [
+  480,
+  720
+ ],
+ "enterprise-hr/web-04-payroll": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "procurement/web-01-dashboard-m": [
+  480,
+  720
+ ],
+ "procurement/web-01-dashboard": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "procurement/web-02-request-m": [
+  480,
+  720
+ ],
+ "procurement/web-02-request": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "procurement/web-03-quotation-m": [
+  480,
+  720
+ ],
+ "procurement/web-03-quotation": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "procurement/web-04-comparison-m": [
+  480,
+  720
+ ],
+ "procurement/web-04-comparison": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "procurement/web-05-order-m": [
+  480,
+  720
+ ],
+ "procurement/web-05-order": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "psquare-website/web-01-home-dark": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-02-home-light": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-03-selected-work": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-04-case-page": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-05-capabilities-dark": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-06-capabilities-light": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-07-studio-wall": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-08-footer": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-09-version-one-home": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "psquare-website/web-10-version-one-story": [
+  480,
+  800,
+  1200,
+  1553
+ ],
+ "real-estate/mobile-01-explore": [
+  360,
+  702
+ ],
+ "real-estate/mobile-02-home": [
+  360,
+  702
+ ],
+ "real-estate/mobile-03-saved": [
+  360,
+  702
+ ],
+ "real-estate/web-01-inventory-m": [
+  480,
+  720
+ ],
+ "real-estate/web-01-inventory": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "real-estate/web-02-leads-m": [
+  480,
+  720
+ ],
+ "real-estate/web-02-leads": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "real-estate/web-03-visits-m": [
+  480,
+  720
+ ],
+ "real-estate/web-03-visits": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "real-estate/web-04-buyer-m": [
+  480,
+  720
+ ],
+ "real-estate/web-04-buyer": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "sline-sales/mobile-01-sales-home": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-02-team": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-03-project-workload": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-04-payment-milestones": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-05-shipment-tracking": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-06-elevator-catalogue": [
+  360,
+  646
+ ],
+ "sline-sales/mobile-07-timeline": [
+  360,
+  646
+ ],
+ "sline-sales/web-01-dashboard": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-02-leads-pipeline": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-03-team-member": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-04-shipments": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-05-elevator-catalogue": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-06-project-overview": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-sales/web-07-payment-milestones": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-services/client-01-home": [
+  360,
+  646
+ ],
+ "sline-services/client-02-sos": [
+  360,
+  646
+ ],
+ "sline-services/client-03-technician-on-the-way": [
+  360,
+  646
+ ],
+ "sline-services/client-04-callback": [
+  360,
+  646
+ ],
+ "sline-services/client-05-membership": [
+  360,
+  646
+ ],
+ "sline-services/client-06-rate-the-visit": [
+  360,
+  646
+ ],
+ "sline-services/technician-01-today": [
+  360,
+  646
+ ],
+ "sline-services/technician-02-parts-bag": [
+  360,
+  646
+ ],
+ "sline-services/technician-03-checklist": [
+  360,
+  646
+ ],
+ "sline-services/web-01-dashboard": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-services/web-02-operations": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-services/web-03-technician-bag": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-services/web-04-live-tracking": [
+  480,
+  800,
+  1200,
+  1568
+ ],
+ "sline-tech-website/web-01-home": [
+  480,
+  800,
+  1200,
+  1552
+ ],
+ "sline-tech-website/web-02-problems": [
+  480,
+  800,
+  1200,
+  1552
+ ],
+ "sline-tech-website/web-03-what-sline-is": [
+  480,
+  800,
+  1200,
+  1552
+ ],
+ "workflow/web-01-builder-m": [
+  480,
+  720
+ ],
+ "workflow/web-01-builder": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "workflow/web-02-dependency-m": [
+  480,
+  720
+ ],
+ "workflow/web-02-dependency": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "workflow/web-03-timeline-m": [
+  480,
+  720
+ ],
+ "workflow/web-03-timeline": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "workflow/web-04-check-m": [
+  480,
+  720
+ ],
+ "workflow/web-04-check": [
+  480,
+  800,
+  1200,
+  1920
+ ],
+ "portrait": [
+  400,
+  700,
+  1000
+ ]
+}
