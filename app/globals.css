@@ -323,7 +323,7 @@ h1{font-size:clamp(36px,11.2vw,56px)}h2{font-size:clamp(30px,8.8vw,46px);line-he
 }
 @media(max-width:760px),(pointer:coarse){.mailto,.cta-tel,.foot-row>a,.back,.mark,.bigmail{min-height:44px;display:inline-flex;align-items:center}.mark{display:flex}}
 @media(max-width:760px){.card h3 a{min-height:40px;display:inline-flex;align-items:center}}
-@media(max-width:760px){.proc-tabs button{transition:none}}
+@media(max-width:900px){.proc-tabs button{transition:none}}
 @media(max-width:900px),(max-height:560px){.head.solid .string{opacity:0;visibility:hidden}}
 @media(max-width:560px){.orb{width:104px;margin-top:-128px;font-size:16px}}
 @media(max-width:430px){.proc-map{margin-top:16px}.proc-map span{top:-16px;width:5.4em;white-space:normal;text-align:center;line-height:1.2}}
