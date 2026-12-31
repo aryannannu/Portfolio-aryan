@@ -50,7 +50,8 @@ function Section({ project: c, data: x }) {
 export default async function Project({ params }) {
   const c = await find(params); if (!c) notFound();
   const next = projects[(projects.indexOf(c) + 1) % projects.length], trade = trades[c.slug];
-  const facts = [...(trade.industry ? [['Industry', trade.industry]] : []), ...c.facts, ...(c.role ? [['My part', c.role]] : [])];
+  const summary = c.part ? [...c.summary.slice(0, 2), ['My part', c.part], ...c.summary.slice(2)] : c.summary;
+  const facts = [...(trade.industry ? [['Industry', trade.industry]] : []), ...c.facts, ...(c.role ? [['Role', c.role]] : [])];
   const index = <ul>{[['overview', 'Overview'], ...c.sections.map(x => [x.id, x.nav])].map(([id, text]) => <li key={id}><a href={`#${id}`}>{text}</a></li>)}</ul>;
   return <Shell path={`/work/${c.slug}`} active="/work" trade={trade}>
     <div className="progress" aria-hidden="true" />
@@ -60,7 +61,7 @@ export default async function Project({ params }) {
     <div className="wrap case-grid">
       <aside><nav className="idx" aria-label="On this page"><Rider name={trade.rider} />{index}</nav><details className="idx-m"><summary>On this page <Plus /></summary>{index}</details></aside>
       <div className="story">
-        <section className="sum" id="overview"><h2>In 30 seconds</h2><dl>{c.summary.map(([name, text]) => <div key={name}><dt>{name}</dt><dd>{text}</dd></div>)}</dl></section>
+        <section className="sum" id="overview"><h2>In 30 seconds</h2><dl>{summary.map(([name, text]) => <div key={name}><dt>{name}</dt><dd>{text}</dd></div>)}</dl></section>
         {c.sections.map(x => <Section key={x.id} project={c} data={x} />)}
       </div>
     </div>

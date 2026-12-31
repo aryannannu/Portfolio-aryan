@@ -3,7 +3,7 @@ import { Arrow } from './icons';
 import ProjectImage from './ProjectImage';
 
 /* title, one line and the way in: used on cards and in the lift */
-export const ProjectText = ({ project: c }) => <><h3><a href={`/work/${c.slug}`}>{c.title}</a></h3><p>{c.line}</p>{c.role && <p className="by">My part: {c.role}</p>}<span className="st-go" aria-hidden="true">View project <Arrow /></span></>;
+export const ProjectText = ({ project: c }) => <><h3><a href={`/work/${c.slug}`}>{c.title}</a></h3><p>{c.line}</p>{c.role && <p className="by">Role: {c.role}</p>}<span className="st-go" aria-hidden="true">View project <Arrow /></span></>;
 
 /* move across the picture to go through the screens (effects/site.js) */
 export default function ProjectCard({ project: c, big, first }) {

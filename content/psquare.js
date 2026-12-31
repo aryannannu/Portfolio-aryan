@@ -1,8 +1,9 @@
 // The five Psquare projects. Facts come from "Psquare Projects.md"; nothing is added to them.
-// role: fill in your own part in a project and it appears on the card and page as "My part".
+// role: a short title, shown on the card and in the facts. part: one or two sentences, shown as "My part" in the summary.
 export default [
 {
-  slug: 'sline-sales', dir: 'sline-sales', field: 'blue', title: 'Sline Sales', role: '',
+  slug: 'sline-sales', dir: 'sline-sales', field: 'blue', title: 'Sline Sales', role: 'Design lead',
+  part: 'I led the design. I worked on the research and the workflow, designed screens and prototypes, and built the design system. I also guided the designers who worked on it with me and handed the work over to developers.',
   promise: 'Elevator sales and delivery, from the first phone call to a lift running in the building.',
   line: 'Leads, quotes, payment milestones, shipments and the team doing the work, held in one place.',
   tags: ['Sales', 'Logistics', 'Design system'], cover: ['web-01-dashboard', 'mobile-01-sales-home'],
@@ -20,7 +21,8 @@ export default [
   ],
 },
 {
-  slug: 'sline-services', dir: 'sline-services', field: 'green', title: 'Sline Services', role: '',
+  slug: 'sline-services', dir: 'sline-services', field: 'green', title: 'Sline Services', role: 'Design lead',
+  part: 'I led the design across the client app, the technician app and the dashboard: research, workflow, screens and the design system. Some screens were made by the team, and I reviewed the work and handed it over to developers.',
   promise: 'When a lift stops, the client, the technician and the office see the same thing.',
   line: 'A client app, a technician app and a live operations dashboard for one elevator service company.',
   tags: ['Service design', 'Field work', 'Live operations'], cover: ['web-01-dashboard', 'client-01-home'],
@@ -37,7 +39,8 @@ export default [
   ],
 },
 {
-  slug: 'arcgrow', dir: 'arcgrow', field: 'yellow', title: 'ArcGrow', role: '',
+  slug: 'arcgrow', dir: 'arcgrow', field: 'yellow', title: 'ArcGrow', role: 'Design lead',
+  part: 'I led the design, from research and workflow to the screens and the design system. The team designed some of the screens with me, and I ran the reviews and the handoff to developers.',
   promise: 'One place for everything an architecture project leaves in the gaps.',
   line: 'Projects, drawings, teams, consultants and approvals for architecture and design firms, in one system.',
   tags: ['Architecture', 'Project operations', 'Documents'], cover: ['web-03-arc-board', 'mobile-02-board'],
