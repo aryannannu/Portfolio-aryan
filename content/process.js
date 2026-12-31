@@ -15,3 +15,4 @@ export const aiStages = [
   ['Align the build', 'Drafts of specifications, acceptance criteria and component documentation.', 'Technical accuracy, agreement with developers and implementation trade-offs.'],
   ['Improve', 'Organising feedback and preparing options for the next version.', 'Interpreting feedback, validating changes and judging whether anything got better.'],
 ];
+export const teamSteps = [['brief', 'Brief', 'One page: the problem, the people and the limits.'], ['align', 'Align', 'Design and development agree on scope and risk.'], ['review', 'Review', 'Early and often, against the brief and not on taste.'], ['handoff', 'Handoff', 'States, edge cases and behaviour, written down.'], ['iterate', 'Iterate', 'Check the built version, then adjust it together.']];

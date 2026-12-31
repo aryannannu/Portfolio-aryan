@@ -1,11 +1,12 @@
 import HomeEffects from '@/components/effects/HomeEffects';
 import Craft from '@/components/home/Craft';
 import Lift from '@/components/home/Lift';
+import MoreProjects from '@/components/home/MoreProjects';
 import { ContactCta, DesignProcess, Education, Experience, Head, Photo, Places } from '@/components/shared';
 import Shell from '@/components/Shell';
-import { facts, skills, teamSteps, toolTokens } from '@/content/home';
+import { facts } from '@/content/home';
 import { meta } from '@/content/meta';
-import { projects, psquare } from '@/content/projects';
+import { projects } from '@/content/projects';
 
 export const metadata = meta('/', 'Aryan Choudhary, Product designer & UX team lead', 'Product designer and UX team lead turning complex SaaS and enterprise workflows into clear products.');
 
@@ -29,22 +30,13 @@ export default function Home() {
       <section id="s-journey" className="jr" data-journey="" aria-label="The journey starts here"><div className="jr-pin"><canvas aria-hidden="true" />
         <div className="jr-start wrap"><h2>Let's start <br />the journey</h2><p>A little about me on the way, then the work.</p><button type="button" className="btn jr-go">Take me through</button></div>
         <dl className="wrap">{facts.map(([fact, detail]) => <div key={fact} className="jr-stop"><dt>{fact}</dt><dd>{detail}</dd></div>)}</dl>
-        <div className="jr-land f-blue"><div className="wrap"><h2>Selected work</h2><p>Products from Psquare, the company I work at. Take the lift: every floor is a project.</p></div></div>
+        <div className="jr-land f-blue"><div className="wrap"><h2>Selected work</h2><p>Three products from Psquare, the company I work at. Take the lift: every floor is a project.</p></div></div>
       </div></section>
-      <Lift id="s-work" projects={psquare} />
-      <section className="wrap"><p className="after"><a className="btn" href="/work">{`See all ${projects.length} projects`}</a></p></section>
-
-      <section id="s-skills" className="sec tone"><div className="wrap"><Head title="Play with my skills">Pick a bubble to read about it, or throw it around. Nothing here can break.</Head>
-        <div className="play-wrap"><div className="play-side"><p id="play-say" aria-live="polite"><b>{skills[0][0]}</b><span>{skills[0][2]}</span></p><button type="button" className="btn small" id="shake">Shake the box</button></div>
-          <div id="play">{skills.map(([name, colour, say]) => <button key={name} type="button" className={`f-${colour}`} data-say={say}>{name}</button>)}{toolTokens.map(name => <button key={name} type="button" className="tool">{name}</button>)}</div></div>
-      </div></section>
+      <Lift id="s-work" projects={projects.slice(0, 3)} />
+      <MoreProjects id="s-more" projects={projects.slice(3)} total={projects.length} />
 
       <Craft id="s-craft" />
       <DesignProcess id="s-process" aiHref="/approach" />
-
-      <section id="s-team" className="sec wrap"><Head title="How a team stays aligned">I coordinate 10+ team members and guide developers through the same five steps on every feature.</Head>
-        <div className="team" data-mol-zone=""><canvas data-mol={teamSteps.map(s => s[0]).join()} aria-hidden="true" /><ol className="steps">{teamSteps.map(([shape, name, say]) => <li key={shape} data-shape={shape}><h3>{name}</h3><p>{say}</p></li>)}</ol></div>
-      </section>
 
       <section id="s-about" className="sec wrap"><Head title="About me" className="about-head">The person behind the workflows, and how I got here.</Head>
         <div className="about-pre"><Photo /><div className="about-say"><div><h3>Curious first,<br />then precise.</h3><p className="lead glow">I came to design from computer applications, so I like knowing how a thing works before deciding how it looks. Most of my work starts with a question nobody has written down yet.</p></div><div className="about-end"><Places /><a className="btn" href="/about">More about me</a></div></div></div>
