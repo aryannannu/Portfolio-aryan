@@ -138,7 +138,8 @@ export default function molecules() {
     document.querySelectorAll('canvas[data-mol]').forEach(cv => {
       const names = cv.dataset.mol.split(','), zone = cv.closest('[data-mol-zone]') || cv; let made;
       new IntersectionObserver(([e], ob) => { if (!e.isIntersecting || made) return; made = true; ob.disconnect();
-        const scroll = 'molScroll' in cv.dataset, f = new Field(cv, names, { n: small ? 3600 : 7000, zone, mono: 'mono' in cv.dataset, layout: ({ w, h }) => ({ x: w / 2, y: h / 2, s: Math.min(h * (scroll ? .56 : .46), w * (scroll ? .36 : .46)) }), tick: scroll && !calm ? f => { const b = cv.getBoundingClientRect(); f.p += (clamp((innerHeight * .85 - b.top) / (innerHeight * .75)) * (names.length - 1) - f.p) * .12; } : null });
+        const scroll = 'molScroll' in cv.dataset, f = new Field(cv, names, { n: small ? 3600 : 7000, zone, mono: 'mono' in cv.dataset, layout: ({ w, h }) => ({ x: w / 2, y: h / 2, s: Math.min(h * (scroll ? .56 : .46), w * (cv.dataset.molScroll === 'rest' ? .32 : scroll ? .36 : .46)) }), tick: scroll && !calm ? f => { const b = cv.getBoundingClientRect(); const late = cv.dataset.molScroll === 'rest', q = clamp((innerHeight * (late ? .48 : .85) - b.top) / (innerHeight * (late ? .46 : .75))) * (names.length - 1), k = Math.floor(q); // "rest": each shape holds still for a moment
+          f.p += ((late ? k + ease(clamp((q - k - .25) / .5)) : q) - f.p) * .12; } : null });
         if (!f.gl) return cv.remove(); if ('cycle' in cv.dataset && !calm) { let k = 0; setInterval(() => { if (f.seen && !document.hidden) f.go(++k % names.length); }, 3600); }
         if (scroll) { if (calm) f.p = names.length - 1; return; }
         const spots = [...zone.querySelectorAll('[data-shape]')], pick = s => { spots.forEach(x => x.classList.toggle('on', x === s)); f.go(names.indexOf(s.dataset.shape)); };

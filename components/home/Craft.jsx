@@ -3,7 +3,10 @@ import { Head } from '../shared';
 
 /* one small feature, from a question to a buildable screen */
 export default function Craft({ id }) {
-  return <section id={id} className="sec wrap">
+  return <section id={id} className="sheet" data-sheet="">
+    {/* a question mark that turns into a flow and then a screen as the page scrolls */}
+    <canvas className="sheet-mol" data-mol="ask,flow,screen" data-mol-scroll="rest" aria-hidden="true" />
+    <div className="wrap">
     <Head title="From question to screen">How I take one small feature from a first question to something a developer can build. Pick a step to see it change.</Head>
     <div className="craft" data-step="3">
       <div className="craft-side"><div className="craft-steps" role="group" aria-label="Design steps">{craftSteps.map(([name, say], i) => <button key={name} type="button" data-say={say} aria-pressed={i === 3}>{name}</button>)}</div><p className="craft-say" aria-live="polite">{craftSteps[3][1]}</p></div>
@@ -16,5 +19,6 @@ export default function Craft({ id }) {
       </div>
     </div>
     <p className="note">An example feature with fictional data.</p>
+    </div>
   </section>;
 }

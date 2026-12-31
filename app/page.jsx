@@ -30,7 +30,7 @@ export default function Home() {
       <section id="s-journey" className="jr" data-journey="" aria-label="The journey starts here"><div className="jr-pin"><canvas aria-hidden="true" />
         <div className="jr-start wrap"><h2>Let's start <br />the journey</h2><p>A little about me on the way, then the work.</p><button type="button" className="btn jr-go">Take me through</button></div>
         <dl className="wrap">{facts.map(([fact, detail]) => <div key={fact} className="jr-stop"><dt>{fact}</dt><dd>{detail}</dd></div>)}</dl>
-        <div className="jr-land f-blue"><div className="wrap"><h2>Selected work</h2><p>Three products from Psquare, the company I work at. Take the lift: every floor is a project.</p></div></div>
+        <div className="jr-land f-blue"><div className="wrap"><h2>Selected work</h2><p>Three of my best, out of ten products I have worked on. Take the lift: every floor is a project.</p></div></div>
       </div></section>
       <Lift id="s-work" projects={projects.slice(0, 3)} />
       <MoreProjects id="s-more" projects={projects.slice(3)} total={projects.length} />

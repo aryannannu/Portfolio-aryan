@@ -164,6 +164,10 @@ export default function site() {
     d.addEventListener('click', e => { if (e.target === d) d.close(); });
   }
 
+  /* the sheet opens from a narrow card to the full width while it scrolls in */
+  const sheet = $('[data-sheet]');
+  if (sheet && !calm) { const grow = () => sheet.style.setProperty('--in', Math.max(0, Math.min(1, (sheet.getBoundingClientRect().top / innerHeight - .42) / .5)).toFixed(3)); addEventListener('scroll', grow, { passive: true }); addEventListener('resize', grow); grow(); }
+
   /* from question to screen: hover, tap or focus a step; plays through once when it comes into view */
   const craft = $('.craft');
   if (craft) {
